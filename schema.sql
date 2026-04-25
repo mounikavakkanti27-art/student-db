@@ -17,7 +17,7 @@ CREATE TABLE "studentDB".students (
 
 -- "studentDB"."class" definition
 
--- Drop table
+-- Drop table information
 
 -- DROP TABLE "studentDB"."class";
 
